@@ -4,6 +4,9 @@ Daily alterations of routines and protocols create high, yet so far unmet demand
 
 ![IntelliEppi](https://github.com/drzeeshanahmed/IntelliEppi/blob/master/IntelliEppi.png)
 
+**Patent:**
+[Neuberger  A, Ahmed Z, Dandekar T. (2014). A system for non-contact monitoring of reaction vessels with electronic bearing support, preparation of suitable vessels and monitoring technology. (Ein System zur beruehrungsfreien Ueberwachung von Reaktionsgefaessen mit elektronischer). DE102014005549A1, Deutsche Patent und Markenamt (DPMA).](https://www.google.com/patents/DE102014005549A1?cl=en)
+
 **Publication:**
 [Neuberger  A, Ahmed Z, Dandekar T. (2017). IntelliEppi: Intelligent reaction monitoring and holistic data management system for the molecular biology lab. biorxiv, doi: https://doi.org/10.1101/184721.](https://www.biorxiv.org/content/early/2017/09/05/184721)
 
